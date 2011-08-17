@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Try it Yourself (CSS Flexbox Layout)</title>
+</head>
+<body>
+<div class="header">
+  <h1>City Gallery</h1>
+</div>
+<div class="row">
+  <div class="column">London</div>
+  <div class="column">Paris</div>
+</div>
+<style>
+* {box-sizing: border-box;}
+body {margin: 0;}
+.header {background-color: #f1f1f1; padding: 20px; text-align: center;}
+.row {display: flex;}
+.column {flex: 50%; padding: 20px; height: 300px;}
+</style>
+</body>
+</html>
